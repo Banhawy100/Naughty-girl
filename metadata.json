@@ -1,0 +1,6 @@
+{
+  "name": "Icy Tower Climb",
+  "description": "Retro brick-tower vertical climbing arcade game with wall bounces, combo jumps, dynamic tower themes, and 4 unlockable playable characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
